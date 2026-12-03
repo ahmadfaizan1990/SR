@@ -99,18 +99,3 @@ If you find this work useful, please cite:
   journal = {Array},
   year    = {2026}
 }
-```
-
----
-
-## Acknowledgments
-
-This work was supported by the Interdisciplinary Research Center for Communication Systems and Sensing and the Department of Electrical Engineering, King Fahd University of Petroleum and Minerals (KFUPM), Dhahran, Saudi Arabia.
-
----
-
-## Contact
-
-For questions or issues, please open a GitHub issue or contact:
-
-- **Naveed Iqbal**: naveediqbal@kfupm.edu.sa
