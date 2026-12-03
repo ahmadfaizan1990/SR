@@ -96,7 +96,7 @@ If you find this work useful, please cite:
 @article{ahmad2026spatial,
   title   = {Spatial and Transformed Domain Residual Networks for Single-Image Super-Resolution},
   author  = {Ahmad, Faizan and Iqbal, Naveed and Brahmi, Brahim},
-  journal = {<Journal Name>},
+  journal = {Array},
   year    = {2026}
 }
 ```
